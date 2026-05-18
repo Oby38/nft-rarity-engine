@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "noEmit": false,
+    "outDir": "dist/pipeline"
+  },
+  "include": ["pipeline/**/*.ts", "lib/**/*.ts", "prisma/seed.ts"],
+  "exclude": ["node_modules", "app"]
+}
